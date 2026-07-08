@@ -1,0 +1,25 @@
+apiVersion: v1
+entries:
+  jlr:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-07-08T15:08:22.428996725Z"
+    description: A Helm chart for Kubernetes
+    digest: 608fcf5906e615cc202766d67f0b4b86305a8eb95a52d434af36799cae3628de
+    name: jlr
+    type: application
+    urls:
+    - jlr-0.1.0.tgz
+    version: 0.1.0
+  tcs:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-07-08T15:08:22.429380777Z"
+    description: A Helm chart for Kubernetes
+    digest: 584a3077afdf4536fba1a31629506ffe58505b6560c2ffaa6505ffe61c392497
+    name: tcs
+    type: application
+    urls:
+    - tcs-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-07-08T15:08:22.428460661Z"
